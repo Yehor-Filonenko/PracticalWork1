@@ -1,0 +1,13 @@
+{
+  "name": "Вугор",
+  "minSize": 50,
+  "maxSize": 120,
+  "density": 0.012,
+  "rarity": 0.72,
+  "valueModifier": 0.153,
+  "baitProbabilities": {
+    "Черв'як": 0.22,
+    "Хліб": 0.05,
+    "Блешня": 0.58
+  }
+}

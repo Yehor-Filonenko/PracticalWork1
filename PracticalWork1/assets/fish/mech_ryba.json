@@ -1,0 +1,13 @@
+{
+  "name": "Риба-меч",
+  "minSize": 150,
+  "maxSize": 300,
+  "density": 0.022,
+  "rarity": 0.72,
+  "valueModifier": 0.024,
+  "baitProbabilities": {
+    "Черв'як": 0.22,
+    "Хліб": 0.05,
+    "Блешня": 0.58
+  }
+}

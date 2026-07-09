@@ -1,0 +1,13 @@
+{
+  "name": "Головатиця",
+  "minSize": 70,
+  "maxSize": 150,
+  "density": 0.018,
+  "rarity": 0.92,
+  "valueModifier": 0.152,
+  "baitProbabilities": {
+    "Черв'як": 0.19,
+    "Хліб": 0.05,
+    "Блешня": 0.49
+  }
+}

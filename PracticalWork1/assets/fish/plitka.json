@@ -1,0 +1,13 @@
+{
+  "name": "Плітка",
+  "minSize": 12,
+  "maxSize": 30,
+  "density": 0.02,
+  "rarity": 0.05,
+  "valueModifier": 4.153,
+  "baitProbabilities": {
+    "Черв'як": 0.88,
+    "Хліб": 0.58,
+    "Блешня": 0.1
+  }
+}

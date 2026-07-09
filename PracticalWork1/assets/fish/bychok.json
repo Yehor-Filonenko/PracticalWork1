@@ -1,0 +1,13 @@
+{
+  "name": "Бичок",
+  "minSize": 10,
+  "maxSize": 25,
+  "density": 0.025,
+  "rarity": 0.05,
+  "valueModifier": 34.447,
+  "baitProbabilities": {
+    "Черв'як": 0.34,
+    "Хліб": 0.05,
+    "Блешня": 0.88
+  }
+}

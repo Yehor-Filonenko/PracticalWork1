@@ -1,0 +1,13 @@
+{
+  "name": "Білий амур",
+  "minSize": 50,
+  "maxSize": 120,
+  "density": 0.03,
+  "rarity": 0.92,
+  "valueModifier": 0.083,
+  "baitProbabilities": {
+    "Черв'як": 0.49,
+    "Хліб": 0.32,
+    "Блешня": 0.1
+  }
+}

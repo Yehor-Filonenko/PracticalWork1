@@ -1,0 +1,13 @@
+{
+  "name": "Судак",
+  "minSize": 35,
+  "maxSize": 90,
+  "density": 0.016,
+  "rarity": 0.5,
+  "valueModifier": 0.224,
+  "baitProbabilities": {
+    "Черв'як": 0.26,
+    "Хліб": 0.05,
+    "Блешня": 0.68
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Язь",
+  "minSize": 25,
+  "maxSize": 50,
+  "density": 0.022,
+  "rarity": 0.05,
+  "valueModifier": 1.989,
+  "baitProbabilities": {
+    "Черв'як": 0.88,
+    "Хліб": 0.58,
+    "Блешня": 0.1
+  }
+}

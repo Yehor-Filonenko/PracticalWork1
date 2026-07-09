@@ -1,0 +1,13 @@
+{
+  "name": "Лаврак",
+  "minSize": 30,
+  "maxSize": 80,
+  "density": 0.022,
+  "rarity": 0.25,
+  "valueModifier": 1.147,
+  "baitProbabilities": {
+    "Черв'як": 0.31,
+    "Хліб": 0.05,
+    "Блешня": 0.79
+  }
+}

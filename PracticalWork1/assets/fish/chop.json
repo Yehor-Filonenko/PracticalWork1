@@ -1,0 +1,13 @@
+{
+  "name": "Чоп",
+  "minSize": 20,
+  "maxSize": 40,
+  "density": 0.018,
+  "rarity": 0.5,
+  "valueModifier": 4.372,
+  "baitProbabilities": {
+    "Черв'як": 0.26,
+    "Хліб": 0.05,
+    "Блешня": 0.68
+  }
+}

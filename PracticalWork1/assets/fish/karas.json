@@ -1,0 +1,13 @@
+{
+  "name": "Карась",
+  "minSize": 15,
+  "maxSize": 35,
+  "density": 0.03,
+  "rarity": 0.05,
+  "valueModifier": 1.641,
+  "baitProbabilities": {
+    "Черв'як": 0.88,
+    "Хліб": 0.58,
+    "Блешня": 0.1
+  }
+}

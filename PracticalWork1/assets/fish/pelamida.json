@@ -1,0 +1,13 @@
+{
+  "name": "Пеламіда",
+  "minSize": 40,
+  "maxSize": 80,
+  "density": 0.022,
+  "rarity": 0.5,
+  "valueModifier": 0.921,
+  "baitProbabilities": {
+    "Черв'як": 0.26,
+    "Хліб": 0.05,
+    "Блешня": 0.68
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Щука",
+  "minSize": 40,
+  "maxSize": 100,
+  "density": 0.014,
+  "rarity": 0.5,
+  "valueModifier": 0.182,
+  "baitProbabilities": {
+    "Черв'як": 0.26,
+    "Хліб": 0.05,
+    "Блешня": 0.68
+  }
+}

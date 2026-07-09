@@ -1,0 +1,13 @@
+{
+  "name": "Верховодка",
+  "minSize": 8,
+  "maxSize": 14,
+  "density": 0.018,
+  "rarity": 0.05,
+  "valueModifier": 32.107,
+  "baitProbabilities": {
+    "Черв'як": 0.88,
+    "Хліб": 0.58,
+    "Блешня": 0.1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Йорж",
+  "minSize": 8,
+  "maxSize": 18,
+  "density": 0.022,
+  "rarity": 0.05,
+  "valueModifier": 15.915,
+  "baitProbabilities": {
+    "Черв'як": 0.34,
+    "Хліб": 0.05,
+    "Блешня": 0.88
+  }
+}

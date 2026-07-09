@@ -1,0 +1,13 @@
+{
+  "name": "Короп",
+  "minSize": 30,
+  "maxSize": 70,
+  "density": 0.035,
+  "rarity": 0.25,
+  "valueModifier": 0.183,
+  "baitProbabilities": {
+    "Черв'як": 0.79,
+    "Хліб": 0.52,
+    "Блешня": 0.1
+  }
+}

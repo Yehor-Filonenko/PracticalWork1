@@ -1,0 +1,13 @@
+{
+  "name": "Клень",
+  "minSize": 20,
+  "maxSize": 45,
+  "density": 0.02,
+  "rarity": 0.05,
+  "valueModifier": 3.361,
+  "baitProbabilities": {
+    "Черв'як": 0.88,
+    "Хліб": 0.58,
+    "Блешня": 0.1
+  }
+}

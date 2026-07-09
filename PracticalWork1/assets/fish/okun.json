@@ -1,0 +1,13 @@
+{
+  "name": "Окунь",
+  "minSize": 12,
+  "maxSize": 35,
+  "density": 0.025,
+  "rarity": 0.05,
+  "valueModifier": 2.371,
+  "baitProbabilities": {
+    "Черв'як": 0.34,
+    "Хліб": 0.05,
+    "Блешня": 0.88
+  }
+}

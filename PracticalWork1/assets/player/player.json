@@ -1,0 +1,9 @@
+{
+    "clips": {
+        "walk_on":     { "fps": 4, "loop": true  },
+        "walk_out":    { "fps": 4, "loop": true  },
+        "idle":        { "fps": 4, "loop": true  },
+        "cast_rod":    { "fps": 4, "loop": false },
+        "waiting_rod": { "fps": 3, "loop": true  }
+    }
+}

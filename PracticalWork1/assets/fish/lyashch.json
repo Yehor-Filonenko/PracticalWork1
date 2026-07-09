@@ -1,0 +1,13 @@
+{
+  "name": "Лящ",
+  "minSize": 25,
+  "maxSize": 50,
+  "density": 0.025,
+  "rarity": 0.25,
+  "valueModifier": 0.607,
+  "baitProbabilities": {
+    "Черв'як": 0.79,
+    "Хліб": 0.52,
+    "Блешня": 0.1
+  }
+}

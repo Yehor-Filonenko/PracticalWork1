@@ -1,0 +1,13 @@
+{
+  "name": "Минь",
+  "minSize": 30,
+  "maxSize": 90,
+  "density": 0.02,
+  "rarity": 0.25,
+  "valueModifier": 0.463,
+  "baitProbabilities": {
+    "Черв'як": 0.31,
+    "Хліб": 0.05,
+    "Блешня": 0.79
+  }
+}

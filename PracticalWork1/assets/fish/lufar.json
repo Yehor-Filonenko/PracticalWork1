@@ -1,0 +1,13 @@
+{
+  "name": "Луфар",
+  "minSize": 30,
+  "maxSize": 100,
+  "density": 0.02,
+  "rarity": 0.25,
+  "valueModifier": 0.765,
+  "baitProbabilities": {
+    "Черв'як": 0.31,
+    "Хліб": 0.05,
+    "Блешня": 0.79
+  }
+}

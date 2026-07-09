@@ -1,0 +1,10 @@
+{
+  "location": "Fisher Story",
+
+    "fishSpecies": [""],
+
+    "animation": {
+    "fps": 5,
+    "loop": true
+  }
+}

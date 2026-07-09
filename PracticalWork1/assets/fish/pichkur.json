@@ -1,0 +1,13 @@
+{
+  "name": "Пічкур",
+  "minSize": 8,
+  "maxSize": 15,
+  "density": 0.02,
+  "rarity": 0.05,
+  "valueModifier": 75.867,
+  "baitProbabilities": {
+    "Черв'як": 0.88,
+    "Хліб": 0.58,
+    "Блешня": 0.1
+  }
+}
